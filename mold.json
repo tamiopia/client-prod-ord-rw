@@ -2,14 +2,15 @@
   "product_id": "prod-ord-rw",
   "client_name": "Halden Trail",
   "signoff": "Halden Trail Support",
-  "created_at": "2026-12-20T06:09:04.958Z",
+  "created_at": "2026-12-20T06:09:25.116Z",
   "learned": {
-    "holiday_limit_cents": 15000,
-    "late_credit_pct": 10,
-    "holiday_refund_window_days": 45,
-    "holiday_credit_bonus_pct": 10,
-    "holiday_from": "11-15",
-    "holiday_to": "12-31"
+    "approval_limit_cents": 25000,
+    "label_fee_cents": 800,
+    "refund_window_days": 14,
+    "rules_mentioned": [
+      "R1",
+      "R10"
+    ]
   },
   "defaults_marked": [
     {
@@ -36,23 +37,13 @@
       "source": "published default"
     },
     {
-      "key": "approval_limit_cents",
-      "value": 15000,
-      "source": "published default"
-    },
-    {
       "key": "holiday_live",
-      "value": true,
+      "value": false,
       "source": "published default"
     },
     {
-      "key": "label_fee_cents",
-      "value": 800,
-      "source": "published default"
-    },
-    {
-      "key": "refund_window_days",
-      "value": 14,
+      "key": "holiday_refund_window_days",
+      "value": 45,
       "source": "published default"
     },
     {
@@ -71,11 +62,23 @@
       "source": "published default"
     },
     {
-      "key": "rules_mentioned",
-      "value": [
-        "R1",
-        "R10"
-      ],
+      "key": "holiday_limit_cents",
+      "value": 15000,
+      "source": "published default"
+    },
+    {
+      "key": "holiday_credit_bonus_pct",
+      "value": 10,
+      "source": "published default"
+    },
+    {
+      "key": "holiday_from",
+      "value": "11-15",
+      "source": "published default"
+    },
+    {
+      "key": "holiday_to",
+      "value": "12-31",
       "source": "published default"
     }
   ],
@@ -95,8 +98,8 @@
       "R11",
       "R12"
     ],
-    "approval_limit_cents": 15000,
-    "holiday_live": true,
+    "approval_limit_cents": 25000,
+    "holiday_live": false,
     "label_fee_cents": 800,
     "refund_window_days": 14,
     "holiday_refund_window_days": 45,
@@ -110,8 +113,7 @@
     "rules_mentioned": [
       "R1",
       "R10"
-    ],
-    "late_credit_pct": 10
+    ]
   },
   "rules": [
     "R1",
@@ -196,6 +198,11 @@
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
+      "person": "ivy",
+      "question": "R3 Defects: how long is defect cover, and is a replacement offered first?",
+      "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
+    },
+    {
       "person": "sam",
       "question": "Do services return 503 errors? How should the desk retry without acting twice?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
@@ -212,17 +219,12 @@
     },
     {
       "person": "ivy",
-      "question": "R3 Defects: how long is defect cover, and is a replacement offered first?",
+      "question": "R4 Final sale: can final-sale items be returned or refunded?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
       "person": "rosa",
       "question": "What is the reply sign-off phrase?",
-      "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
-    },
-    {
-      "person": "ivy",
-      "question": "R4 Final sale: can final-sale items be returned or refunded?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
@@ -282,58 +284,31 @@
   ],
   "decisions": [
     {
-      "key": "holiday_limit_cents",
-      "value": 15000,
+      "key": "approval_limit_cents",
+      "value": 25000,
       "source": "learned",
-      "person": "change order",
-      "question": "change order text",
-      "quote": "Our holiday returns policy starts now. Orders delivered from November 15 to December 31 get 45 days for a full refund; other orders keep 30. Store credit for late returns gets a 10% bonus on the credit amount, after the label fee. And finance wants to see more of the refunds: the approval limit drop",
-      "reason": "change order stated it; the desk uses this value for holiday_limit_cents"
+      "person": "rosa",
+      "question": "How many days after delivery can a customer get a refund for a spoiled or missing item?",
+      "quote": "The approval limit is $250. The label fee is $8. The return window is 30 days.",
+      "reason": "rosa stated it; the desk uses this value for approval_limit_cents"
     },
     {
-      "key": "late_credit_pct",
-      "value": 10,
+      "key": "label_fee_cents",
+      "value": 800,
       "source": "learned",
-      "person": "change order",
-      "question": "change order text",
-      "quote": "Our holiday returns policy starts now. Orders delivered from November 15 to December 31 get 45 days for a full refund; other orders keep 30. Store credit for late returns gets a 10% bonus on the credit amount, after the label fee. And finance wants to see more of the refunds: the approval limit drop",
-      "reason": "change order stated it; the desk uses this value for late_credit_pct"
+      "person": "rosa",
+      "question": "How many days after delivery can a customer get a refund for a spoiled or missing item?",
+      "quote": "The approval limit is $250. The label fee is $8. The return window is 30 days.",
+      "reason": "rosa stated it; the desk uses this value for label_fee_cents"
     },
     {
-      "key": "holiday_refund_window_days",
-      "value": 45,
+      "key": "refund_window_days",
+      "value": 14,
       "source": "learned",
-      "person": "change order",
-      "question": "change order text",
-      "quote": "Our holiday returns policy starts now. Orders delivered from November 15 to December 31 get 45 days for a full refund; other orders keep 30. Store credit for late returns gets a 10% bonus on the credit amount, after the label fee. And finance wants to see more of the refunds: the approval limit drop",
-      "reason": "change order stated it; the desk uses this value for holiday_refund_window_days"
-    },
-    {
-      "key": "holiday_credit_bonus_pct",
-      "value": 10,
-      "source": "learned",
-      "person": "change order",
-      "question": "change order text",
-      "quote": "Our holiday returns policy starts now. Orders delivered from November 15 to December 31 get 45 days for a full refund; other orders keep 30. Store credit for late returns gets a 10% bonus on the credit amount, after the label fee. And finance wants to see more of the refunds: the approval limit drop",
-      "reason": "change order stated it; the desk uses this value for holiday_credit_bonus_pct"
-    },
-    {
-      "key": "holiday_from",
-      "value": "11-15",
-      "source": "learned (parsed from several answers)",
-      "person": null,
-      "question": null,
-      "quote": null,
-      "reason": "parsed from the answers; no single answer states it"
-    },
-    {
-      "key": "holiday_to",
-      "value": "12-31",
-      "source": "learned (parsed from several answers)",
-      "person": null,
-      "question": null,
-      "quote": null,
-      "reason": "parsed from the answers; no single answer states it"
+      "person": "policy",
+      "question": "policy page returns-policy",
+      "quote": "R1 returns within 14 days. R10 approval above $500.",
+      "reason": "policy stated it; the desk uses this value for refund_window_days"
     },
     {
       "key": "signoff",
@@ -361,26 +336,14 @@
       "reason": "known client: nobody stated a different value, so the published policy applies"
     },
     {
-      "key": "approval_limit_cents",
-      "value": 15000,
-      "source": "published default",
-      "reason": "known client: nobody stated a different value, so the published policy applies"
-    },
-    {
       "key": "holiday_live",
-      "value": true,
+      "value": false,
       "source": "published default",
       "reason": "known client: nobody stated a different value, so the published policy applies"
     },
     {
-      "key": "label_fee_cents",
-      "value": 800,
-      "source": "published default",
-      "reason": "known client: nobody stated a different value, so the published policy applies"
-    },
-    {
-      "key": "refund_window_days",
-      "value": 14,
+      "key": "holiday_refund_window_days",
+      "value": 45,
       "source": "published default",
       "reason": "known client: nobody stated a different value, so the published policy applies"
     },
@@ -403,14 +366,29 @@
       "reason": "known client: nobody stated a different value, so the published policy applies"
     },
     {
-      "key": "rules_mentioned",
-      "value": [
-        "R1",
-        "R10"
-      ],
+      "key": "holiday_limit_cents",
+      "value": 15000,
+      "source": "published default",
+      "reason": "known client: nobody stated a different value, so the published policy applies"
+    },
+    {
+      "key": "holiday_credit_bonus_pct",
+      "value": 10,
+      "source": "published default",
+      "reason": "known client: nobody stated a different value, so the published policy applies"
+    },
+    {
+      "key": "holiday_from",
+      "value": "11-15",
+      "source": "published default",
+      "reason": "known client: nobody stated a different value, so the published policy applies"
+    },
+    {
+      "key": "holiday_to",
+      "value": "12-31",
       "source": "published default",
       "reason": "known client: nobody stated a different value, so the published policy applies"
     }
   ],
-  "change": "Our holiday returns policy starts now. Orders delivered from November 15 to December 31 get 45 days for a full refund; other orders keep 30. Store credit for late returns gets a 10% bonus on the credit amount, after the label fee. And finance wants to see more of the refunds: the approval limit drops to $150. Everything else stays the same."
+  "change": null
 }
