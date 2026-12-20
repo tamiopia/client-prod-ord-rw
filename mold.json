@@ -2,7 +2,7 @@
   "product_id": "prod-ord-rw",
   "client_name": "Halden Trail",
   "signoff": "Halden Trail Support",
-  "created_at": "2026-12-20T06:14:12.990Z",
+  "created_at": "2026-12-20T06:14:31.437Z",
   "learned": {
     "approval_limit_cents": 25000,
     "label_fee_cents": 800,
@@ -198,11 +198,6 @@
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
-      "person": "ivy",
-      "question": "R3 Defects: how long is defect cover, and is a replacement offered first?",
-      "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
-    },
-    {
       "person": "sam",
       "question": "Do services return 503 errors? How should the desk retry without acting twice?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
@@ -219,12 +214,17 @@
     },
     {
       "person": "ivy",
-      "question": "R4 Final sale: can final-sale items be returned or refunded?",
+      "question": "R3 Defects: how long is defect cover, and is a replacement offered first?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
       "person": "rosa",
       "question": "What is the reply sign-off phrase?",
+      "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
+    },
+    {
+      "person": "ivy",
+      "question": "R4 Final sale: can final-sale items be returned or refunded?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
