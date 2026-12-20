@@ -2,7 +2,7 @@
   "product_id": "prod-ord-rw",
   "client_name": "Halden Trail",
   "signoff": "Halden Trail Support",
-  "created_at": "2026-12-20T06:18:07.418Z",
+  "created_at": "2026-12-20T06:18:26.563Z",
   "learned": {
     "approval_limit_cents": 25000,
     "label_fee_cents": 800,
@@ -163,13 +163,13 @@
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
-      "person": "sam",
-      "question": "Idempotency keys on money calls? How do we stop a retry or duplicate paying twice?",
+      "person": "ivy",
+      "question": "R8 Gifts: what can a gift recipient get, cash or store credit?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
-      "person": "rosa",
-      "question": "How much store credit is offered for a late report, and within how many days?",
+      "person": "sam",
+      "question": "Idempotency keys on money calls? How do we stop a retry or duplicate paying twice?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "person": "ivy",
-      "question": "R8 Gifts: what can a gift recipient get, cash or store credit?",
+      "question": "R3 Defects: how long is defect cover, and is a replacement offered first?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "person": "rosa",
-      "question": "What is the cutoff day and time for skip, pause, meal swap, or address change?",
+      "question": "How much store credit is offered for a late report, and within how many days?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
@@ -199,7 +199,7 @@
     },
     {
       "person": "ivy",
-      "question": "R3 Defects: how long is defect cover, and is a replacement offered first?",
+      "question": "R4 Final sale: can final-sale items be returned or refunded?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
@@ -208,18 +208,18 @@
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
-      "person": "rosa",
-      "question": "How many weeks can a customer pause a subscription?",
-      "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
-    },
-    {
       "person": "tomas",
       "question": "What is the approval limit in dollars? Does exactly the limit need approval?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
-      "person": "ivy",
-      "question": "R4 Final sale: can final-sale items be returned or refunded?",
+      "person": "rosa",
+      "question": "What is the cutoff day and time for skip, pause, meal swap, or address change?",
+      "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
+    },
+    {
+      "person": "rosa",
+      "question": "How many weeks can a customer pause a subscription?",
       "answer": "The approval limit is $250. The label fee is $8. The return window is 30 days."
     },
     {
